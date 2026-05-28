@@ -18,4 +18,4 @@ client.on('guildMemberAdd', (member) => {
   }
 });
 
-client.login('MTUwOTU3MzY0OTM3NDY0MjM1MA.GCfdAN.hdepmqS95HL37e427lvDXxTbmFj-Xg_8Zn6ook');
+client.login('MTUwOTU3MzY0OTM3NDY0MjM1MA.GCfdAN.hdepmqS95HL37e427lvDXxTbmFj-Xg_8Zn6ook')
